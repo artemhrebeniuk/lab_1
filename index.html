@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Мій університет — ХНУРЕ</title>
+</head>
+<body>
+    <!-- Основна таблиця сторінки -->
+    <table border="1" width="100%" cellspacing="0" cellpadding="10">
+        <!-- Заголовок -->
+        <tr>
+            <td colspan="2" align="center" bgcolor="#cce0ff">
+                <h1>Харківський національний університет радіоелектроніки</h1>
+                <p><b>Мій університет — місце, де народжуються інженери майбутнього</b></p>
+            </td>
+        </tr>
+
+        <!-- Меню навігації -->
+        <tr>
+            <td colspan="2" align="center" bgcolor="#b3c6ff">
+                <a href="#text">Оформлений текст</a> |
+                <a href="#list">Список</a> |
+                <a href="#table">Таблиця</a> |
+                <a href="#form">Форма</a> |
+                <a href="#map">Зображення</a>
+            </td>
+        </tr>
+
+        <!-- Основний контент -->
+        <tr valign="top">
+            <!-- Ліва частина -->
+            <td width="70%" bgcolor="#e6f0ff">
+
+                <!-- Оформлений текст -->
+                <h2 id="text">Оформлений текст</h2>
+                <p>Загальна кількість перестановок з <i>n</i> елементів дорівнює <b>добутку всіх цілих чисел</b> від <i>1</i> до <i>n</i>:</p>
+                <p><b>P<sub>n</sub> = 1 &times; 2 &times; 3 &times; ... &times; (n - 2) &times; (n - 1) &times; n</b></p>
+                <p>Для великих <i>n</i> ця кількість зростає дуже швидко, що можна позначити як <b>n!</b> (факторіал).</p>
+
+                <!-- Список визначень -->
+                <h2 id="list">Список дисциплін 3-го курсу</h2>
+                    <dl>
+                        <dt><b>Веб-розробка</b></dt>
+                        <dd>Вивчення створення веб-сайтів, верстки, роботи з HTML, CSS та JavaScript.</dd>
+
+                        <dt><b>Моделювання систем</b></dt>
+                        <dd>Методи створення математичних та комп’ютерних моделей різних систем.</dd>
+
+                        <dt><b>Тестування програмного забезпечення</b></dt>
+                        <dd>Основи перевірки ПЗ, методи тестування та автоматизація процесу.</dd>
+
+                        <dt><b>Архітектура комп'ютерів</b></dt>
+                        <dd>Будова сучасних комп’ютерів, процесорів та систем пам’яті.</dd>
+
+                        <dt><b>Крос-платформне програмування</b></dt>
+                        <dd>Розробка програм, що працюють на різних операційних системах.</dd>
+
+                        <dt><b>Системне програмне забезпечення</b></dt>
+                        <dd>Програми, які забезпечують роботу ОС та взаємодію з апаратним забезпеченням.</dd>
+
+                        <dt><b>Комп'ютерна схемотехніка</b></dt>
+                        <dd>Проєктування та аналіз цифрових і аналогових електронних схем.</dd>
+
+                        <dt><b>Фізичне виховання та спорт</b></dt>
+                        <dd>Розвиток фізичних навичок та підтримка здоров’я студентів.</dd>
+
+                        <dt><b>Soft skills. Соціально-психологічні</b></dt>
+                        <dd>Розвиток комунікативних, лідерських та психологічних навичок.</dd>
+                    </dl>
+
+
+                <!-- Таблиця -->
+                <h2 id="table">Фрагмент періодичної системи елементів</h2>
+                <table border="1" cellspacing="0" cellpadding="5" align="center">
+                    <tr bgcolor="#b3d9ff">
+                        <th>№</th><th>Елемент</th><th>Символ</th><th>Атомна маса</th>
+                    </tr>
+                    <tr>
+                        <td>1</td><td>Водень</td><td>H</td><td>1.008</td>
+                    </tr>
+                    <tr>
+                        <td>2</td><td>Гелій</td><td>He</td><td>4.0026</td>
+                    </tr>
+                    <tr>
+                        <td>3</td><td>Літій</td><td>Li</td><td>6.94</td>
+                    </tr>
+                    <tr>
+                        <td>4</td><td>Берилій</td><td>Be</td><td>9.0122</td>
+                    </tr>
+                    <tr>
+                        <td>5</td><td>Бор</td><td>B</td><td>10.81</td>
+                    </tr>
+                </table>
+
+                <!-- Форма -->
+                <h2 id="form">Форма введення комплектуючих ПК</h2>
+                <form action="#" method="post">
+                    <label>Процесор: <input type="text" name="cpu"></label><br><br>
+                    <label>Материнська плата: <input type="text" name="motherboard"></label><br><br>
+                    <label>Оперативна пам’ять: <input type="text" name="ram"></label><br><br>
+                    <label>Відеокарта: <input type="text" name="gpu"></label><br><br>
+                    <label>Накопичувач: <input type="text" name="storage"></label><br><br>
+                    <label>Тип корпусу:
+                        <select name="case">
+                            <option>ATX</option>
+                            <option>mATX</option>
+                            <option>Mini-ITX</option>
+                        </select>
+                    </label><br><br>
+                    <input type="submit" value="Відправити">
+                    <input type="reset" value="Очистити">
+                </form>
+
+                <!-- Зображення-карта -->
+                <h2 id="map">Зображення з клікабельними зонами</h2>
+                <p>Натисни на різні частини зображення, щоб перейти:</p>
+               <img src="https://nure.ua/wp-content/themes/nure/images/logo.png?v=2.0" alt="ХНУРЕ" usemap="#nuremap" width="200" height="200">
+
+<map name="nuremap">
+    <area shape="rect" coords="0,0,66,200" href="https://nure.ua/" alt="Сайт університету" target="_blank">
+    <area shape="rect" coords="66,0,133,200" href="https://nure.ua/faculty/fakultet-kompyuternoyi-inzheneriyi-ta-upravlinnya" alt="Факультет КІУ" target="_blank">
+    <area shape="rect" coords="133,0,200,200" href="https://cist.nure.ua/ias/app/tt/f?p=778:2:239160067691023" alt="Розклад" target="_blank">
+</map>
+
+
+            <!-- Права частина -->
+            <td width="30%" bgcolor="#d6e0f5" align="center">
+                <h3>Пошук</h3>
+                <form>
+                    <input type="text" name="search" placeholder="Введіть запит">
+                    <input type="submit" value="Знайти">
+                </form>
+                <h3>Навігація</h3>
+                <p><a href="#text">Оформлений текст</a></p>
+                <p><a href="#list">Список</a></p>
+                <p><a href="#table">Таблиця</a></p>
+                <p><a href="#form">Форма</a></p>
+                <p><a href="#map">Зображення</a></p>
+            </td>
+        </tr>
+
+        <!-- Нижній колонтитул -->
+        <tr>
+            <td colspan="2" align="center" bgcolor="#b3c6ff">
+                <p>&copy; 2025 Харківський національний університет радіоелектроніки, кафедра ЕОМ</p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
